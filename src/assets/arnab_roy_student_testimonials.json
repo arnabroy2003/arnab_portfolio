@@ -1,0 +1,100 @@
+{
+  "section_title": "Student Mentorship & Class Feedback",
+  "source": "User-provided student feedback sheet",
+  "total_students": 15,
+  "linkedin_profiles_count": 5,
+  "privacy_note": "Email addresses are included for source-data completeness only. Do not display student email addresses on the public portfolio.",
+  "linkedin_display_rule": "Render a LinkedIn profile button only when linkedin_url is a non-empty valid URL. Do not render an empty, disabled, or placeholder LinkedIn button.",
+  "testimonials": [
+    {
+      "name": "Mahaboob Raza",
+      "email": "mahaboobraza446@gmail.com",
+      "linkedin_url": null,
+      "feedback": "Very interactive class, teaching on point, very good doubt clearing."
+    },
+    {
+      "name": "Dhiraj Kumar",
+      "email": "er.dhirajrajpoot@gmail.com",
+      "linkedin_url": null,
+      "feedback": "Teaching style different from others, it's very understandable and easy to learn."
+    },
+    {
+      "name": "Mohammed Salih C K",
+      "email": "msalihck01@gmail.com",
+      "linkedin_url": null,
+      "feedback": "Very interesting and attractive class. I understand the topics clearly."
+    },
+    {
+      "name": "Chinthala Sreeja",
+      "email": "chinthalasreejareddy85@gmail.com",
+      "linkedin_url": null,
+      "feedback": "One of the best teaching sir, I can understand very easily the concepts."
+    },
+    {
+      "name": "Vaishnavi Shekhar Patil",
+      "email": "vaishnavipatil9560@gmail.com",
+      "linkedin_url": null,
+      "feedback": "Thank you sir for these classes. I got to learn a lot from these. Looking forward to learn more from CODEXINTERN."
+    },
+    {
+      "name": "Abhilipsa Mohapatra",
+      "email": "abhilipsamohapatra21@gmail.com",
+      "linkedin_url": null,
+      "feedback": "This class is more useful for me to grow up my knowledge and skills. This teaching process is very good."
+    },
+    {
+      "name": "Varshitha B R",
+      "email": "varshithabr31@gmail.com",
+      "linkedin_url": null,
+      "feedback": "Sir teaches Python very well. Please take more classes for advanced Python too."
+    },
+    {
+      "name": "Pratibha Krishna Nandgadkar",
+      "email": "pratibhanandgadkar5@gmail.com",
+      "linkedin_url": null,
+      "feedback": "You teach very well sir, I understand very well."
+    },
+    {
+      "name": "Shivam Mishra",
+      "email": "shivammishra5291@gmail.com",
+      "linkedin_url": null,
+      "feedback": "Nice class sir, I understood all the points."
+    },
+    {
+      "name": "Varun Koushik",
+      "email": "varun.koushik1028@gmail.com",
+      "linkedin_url": null,
+      "feedback": "Cleared all my doubts."
+    },
+    {
+      "name": "Murali Dharavath",
+      "email": "dharavathm318@gmail.com",
+      "linkedin_url": "https://www.linkedin.com/in/murali-dharavath",
+      "feedback": "Good experience learning with you 😁"
+    },
+    {
+      "name": "Kondeti Mukhesh",
+      "email": "kondetimukhesh@gmail.com",
+      "linkedin_url": "https://www.linkedin.com/in/mukhesh-kondeti",
+      "feedback": "My internship as a Python Developer at CodexIntern was an excellent experience that significantly enhanced my skills. CodexIntern provides a great platform for freshers to gain technical knowledge and practical exposure."
+    },
+    {
+      "name": "Rishabh Tiwari",
+      "email": "rishabhtiwari220932@acropolis.in",
+      "linkedin_url": "https://www.linkedin.com/in/rishabh-tiwari0119",
+      "feedback": "It was an amazing experience working on different projects as an intern. It gave me a chance to refresh my coding skills and build up my GitHub. I also suggest adding problem statements as part of the internship to improve problem-solving abilities. Had a good one month working on projects."
+    },
+    {
+      "name": "Sakshi Ratanlal Gupta",
+      "email": "sakshigupta297973@gmail.com",
+      "linkedin_url": "https://www.linkedin.com/in/sakshi-gupta-69bb34282",
+      "feedback": "This internship allowed me to sharpen my technical skills. This experience will benefit my future career. It helped me grow professionally and gain confidence. Special thanks to Arnab sir for his constant support. I am extremely grateful to CODEXINTERN for this wonderful opportunity."
+    },
+    {
+      "name": "MITTAPELLI SRIVANI",
+      "email": "srivani21921@gmail.com",
+      "linkedin_url": "https://www.linkedin.com/in/srivani-mittapelli-a6417b344/",
+      "feedback": "Thankyou Arnab sir for such Balanced and thorough Course, Each lesson focused on one key idea at a time, which helped me stay focused and not feel lost. Instead of huge, overly complex datasets, we worked with clean examples that made it easier to see what the data was doing. Every topic followed the same kind of rhythm: concept → code demo → short exercise. It made learning feel calm and predictable in the best way. I now find myself questioning how data is used in news stories, reports, and even daily life. Thanks again for your time, energy, and patience throughout. I truly walked away with more than just skills—I walked away with perspective."
+    }
+  ]
+}
